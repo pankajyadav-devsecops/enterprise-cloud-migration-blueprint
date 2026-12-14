@@ -1,0 +1,5 @@
+Wave,ScopeDescription,Environment,PlannedWindowUTC,MigrationLead,RollbackCutoffUTC,Status
+Wave-0,Landing Zone & ExpressRoute Verification,Platform,2026-01-10T02:00Z,Pankaj Yadav,N/A,Completed
+Wave-1,Pilot Stateless & Retire Workloads,Dev/Test,2026-01-24T01:00Z,Pankaj Yadav,2026-01-24T04:00Z,Planned
+Wave-2,Tier-2 Internal Web & App Workloads,UAT/Prod,2026-02-07T01:00Z,Pankaj Yadav,2026-02-07T04:30Z,Planned
+Wave-3,Tier-1 Mission-Critical Workloads,Prod,2026-02-21T00:00Z,Pankaj Yadav,2026-02-21T03:30Z,Planned

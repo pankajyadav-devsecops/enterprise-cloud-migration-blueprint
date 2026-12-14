@@ -1,0 +1,4 @@
+AppID,ApplicationName,BusinessCriticality,CurrentHost,OS_Or_Runtime,DatabaseEngine,6R_Strategy,TargetAzureService,WaveNumber,RTO_Minutes,RPO_Minutes
+APP-001,Internal-Portal,Tier-2,vm-portal-01,Windows Server 2019,Azure SQL Candidate,Replatform,App Service + Azure SQL,Wave-2,60,15
+APP-002,Core-ERP-Bridge,Tier-1,vm-erp-01,RHEL 8,SQL Server 2019,Rehost,Azure VM + SQL MI,Wave-3,30,5
+APP-003,Legacy-Reporting-Batch,Tier-3,vm-rpt-09,Windows Server 2012,None,Retire,Archive & Decommission,Wave-1,N/A,N/A
